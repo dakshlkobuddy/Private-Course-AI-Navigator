@@ -1,0 +1,950 @@
+{
+    "chunks": [
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 0.0,
+            "end": 16.080000000000002,
+            "text": "In today's video, we will learn about Core Web Vitals and why they are important. Like this video and keep your energy high. The thing is that your website should run on all devices in iPad, iPhone, Android, Surface Pro 4."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 16.080000000000002,
+            "end": 28.48,
+            "text": "Because we have to give a good experience to all users through our website. In this video, we will also learn that there is a hidden tool in Chrome called Lighthouse. And how you can use it to enhance your website."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 28.48,
+            "end": 34.08,
+            "text": "So write in the comment section below, Sigma Batch OP. Let's go to the computer screen. Let's roll the intro."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 43.120000000000005,
+            "end": 50.24,
+            "text": "So guys, I have come to my computer screen. And now I will make a new folder named Video 6. Video 6."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 50.24,
+            "end": 60.96,
+            "text": "And here in Video 6, I will open VS Code as always. And the thing I am going to tell you today is very important from the aspect of SEO. First of all, I want to tell you what SEO is."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 60.96,
+            "end": 67.84,
+            "text": "SEO stands for Search Engine Optimization. If you see any website, it has SEO in it. Let's take the example of Amazon.in."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 67.84,
+            "end": 76.4,
+            "text": "I opened Amazon.in. So Amazon.in wants this website to be loaded as soon as possible. So that their products can come in search."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 76.4,
+            "end": 84.72,
+            "text": "Google is a search engine. Google's responsibility is to show the best pages to the users. So Google wants to show only those pages that are fast."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 84.72,
+            "end": 92.88000000000001,
+            "text": "They present the information very well. And along with that, there are some things in them that the user has a good experience. For example, let's say there are two pages."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 92.88000000000001,
+            "end": 100.48,
+            "text": "One page has told about dog food. The other page has also told exactly the same thing about dog food. But the page 2 of these two is loaded very fast."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 100.48,
+            "end": 105.04,
+            "text": "It loads well. So Google will give it more preference. Along with that, there are core web vitals."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 105.04,
+            "end": 110.72,
+            "text": "Which Google considers to rank two pages. First of all, it is content. Content is the most important."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 110.8,
+            "end": 121.68,
+            "text": "What do you have on one page? If your content is good, then maybe your website can rank without core web vitals. But if you are competing with a page that has presented almost similar quality content."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 121.68,
+            "end": 131.2,
+            "text": "Then your core web vitals will be seen. And if your core web vitals are good, then you will be given preference. So the first thing that comes in the core web vitals is your CLS."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 131.2,
+            "end": 136.32,
+            "text": "You see this video here. Which I have run from web.dev website. You will see that someone comes to your website."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 136.32,
+            "end": 143.6,
+            "text": "And he is trying to cancel the order here. And by mistake, the time he canceled, this thing above became visible. And he shifted the layout."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 143.6,
+            "end": 147.76,
+            "text": "And the order is complete. But the user wanted the order to be incomplete. He wanted to click on no."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 147.76,
+            "end": 153.92,
+            "text": "In this case, the user experience is very bad. And as you saw in this video, it should not be like this. That's why our CLS should be as low as possible."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 153.92,
+            "end": 159.67999999999998,
+            "text": "Now what is the definition of CLS? Cumulative layout shift means. How much is shifting while the page is loading."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 159.67999999999998,
+            "end": 164.32,
+            "text": "Assume that you have loaded the page. And first of all, you get to see this. It was above first."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 164.32,
+            "end": 169.44000000000003,
+            "text": "And after that, when this keyterm part was loaded. So everything shifted down. Layout should not shift."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 169.44000000000003,
+            "end": 175.20000000000002,
+            "text": "If you put width and height in images. Then the layout will not shift. The next metric we are going to talk about is LCP."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 175.20000000000002,
+            "end": 181.36,
+            "text": "And LCP stands for Largest Contextual Paint. This means that if the user is viewing a page. Then the biggest element on it."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 181.36,
+            "end": 186.56,
+            "text": "For example, the biggest part in this is this image. How long is it loading? Means the whole page will be loaded."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 186.56,
+            "end": 191.28,
+            "text": "But the biggest looking element. Which is the most important. How long is it loading?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 191.28,
+            "end": 198.56,
+            "text": "Assume that web.dev and Google. A good LCP score should be 2.5 seconds. Means the biggest element should be loaded in 2.5 seconds."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 198.56,
+            "end": 204.56,
+            "text": "After this comes the third metric which is FID. Which stands for First Input Delay. First Input Delay means that."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 204.56,
+            "end": 210.07999999999998,
+            "text": "If any user has clicked on any input element. Like on a button or any type of input. On a page."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 210.07999999999998,
+            "end": 215.84,
+            "text": "So how long does that input process? For example, if you click on a button. So how long does that button click browser process?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 215.84,
+            "end": 221.68,
+            "text": "And if we assume Google and web.dev. So in less than 100 milliseconds. Your input should start processing."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 221.68,
+            "end": 225.84,
+            "text": "So these were the three core web vitals. Which are very important. For your information."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 225.84,
+            "end": 230.56,
+            "text": "These core web vitals are updated. But these three are very important. And you should know."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 230.56,
+            "end": 234.07999999999998,
+            "text": "Now I will show you. What is the lighthouse report? And why do they generate?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 234.07999999999998,
+            "end": 241.44,
+            "text": "And how will these three core web vitals get value from there? So I will tell you here. If you will inspect by right clicking."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 241.44,
+            "end": 246.16,
+            "text": "And you may be coming to the right side. So you can click here and bring it down. By clicking here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 246.16,
+            "end": 250.95999999999998,
+            "text": "If you want, you can bring it here again. And by clicking here, you can bring it down. I prefer it down."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 250.95999999999998,
+            "end": 258.56,
+            "text": "Because I am used to seeing it down from the starting. Now you can see the option of lighthouse here. Lighthouse basically generates a report for you."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 258.56,
+            "end": 265.28,
+            "text": "And tells you. What can be improved in your HTML page? For example, if I want to see here on mobile."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 265.28,
+            "end": 271.44,
+            "text": "How mobile users see my website. So I will click on mobile. Or I will click on desktop."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 271.44,
+            "end": 275.2,
+            "text": "I will close this tab. I will click on mobile. And I will click on analyze page load."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 275.2,
+            "end": 278.32,
+            "text": "So this will generate a report. Lighthouse for me. You can see here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 278.32,
+            "end": 283.04,
+            "text": "That a report has been generated. In this, performance, accessibility. Best practices, SE and PWA."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 283.12,
+            "end": 287.20000000000005,
+            "text": "All these things are being shown. Now here you can see. Some things are shown in red."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 287.20000000000005,
+            "end": 292.40000000000003,
+            "text": "That is, the scope of improvement is in the page. Now here you are telling. That size your images properly."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 292.40000000000003,
+            "end": 298.0,
+            "text": "Your website can be loaded 2.7 seconds fast. So all these suggestions. They are given to you."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 298.0,
+            "end": 304.56,
+            "text": "Through lighthouse. And if you incorporate these suggestions. Then your website will be loaded quite well."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 304.56,
+            "end": 309.6,
+            "text": "And will give a good experience to the user. Now you can see here. Image elements do not have explicit width and height."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 309.6,
+            "end": 314.16,
+            "text": "So you should give width and height. The image width and height attribute. Which we read in the last video."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 314.16,
+            "end": 318.56,
+            "text": "That should be used. So that in your browser. There is a reserve space."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 318.56,
+            "end": 324.40000000000003,
+            "text": "When we set width and height in HTML. Then there is a reserve space in the browser. Otherwise if we do not set height and width."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 324.40000000000003,
+            "end": 328.40000000000003,
+            "text": "Then what will happen. That our browser. It will not know how much space to reserve."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 328.40000000000003,
+            "end": 334.0,
+            "text": "And as long as the CSS will load. All the page will shift from bottom to top. So we don't want our page."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 334.0,
+            "end": 338.56,
+            "text": "Shift in loading time. If our page starts shifting. So if we are going to click here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 338.56,
+            "end": 344.16,
+            "text": "So by mistake when it shifts. Then we can click here. Suppose an image was going to come here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 344.16,
+            "end": 349.28000000000003,
+            "text": "I am going to click here. And as long as I clicked. During that time this image was loaded."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 349.28000000000003,
+            "end": 352.96000000000004,
+            "text": "And all this content shifted down. And instead of clicking here by mistake. I will click on the image."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 352.96000000000004,
+            "end": 358.16,
+            "text": "This is called cumulative layout shift. So this kind of shift. Is not preferred at all."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 358.16,
+            "end": 362.16,
+            "text": "Google does not prefer at all. And this should be the least. You can see that the space is very less."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 362.16,
+            "end": 366.40000000000003,
+            "text": "Cumulative layout shift. So we have to keep the cumulative layout shift. So that our user."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 366.40000000000003,
+            "end": 371.36,
+            "text": "Can get a very good experience. So here are many more suggestions. And this is for our mobile."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 371.36,
+            "end": 375.76,
+            "text": "Now we can generate a desktop report. And the desktop report will be generated. So as you can see."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 375.76,
+            "end": 381.36,
+            "text": "That it has generated a report. 92 marks in performance. 100 out of 82 in accessibility."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 381.36,
+            "end": 384.32,
+            "text": "75 in best practices. 75 in SEO. Now you see here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 384.32,
+            "end": 388.0,
+            "text": "That the good things. That have been told here. And the scope of improvement."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 388.0,
+            "end": 392.0,
+            "text": "Lighthouse tells you. So this is a hidden tool. Which we should all use."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 392.0,
+            "end": 396.15999999999997,
+            "text": "Now I want to tell you. About meta tags and meta description. So what I will do here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 396.15999999999997,
+            "end": 400.56,
+            "text": "That I will make a new file. I will name it index.html. And after making one html file."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 400.56,
+            "end": 403.91999999999996,
+            "text": "The first SEO element. I want to tell you. That is title."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 403.91999999999996,
+            "end": 409.35999999999996,
+            "text": "If your title is reflecting. The content of your page. Then this is a very good SEO practice."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 409.35999999999996,
+            "end": 413.52,
+            "text": "Whenever your page is changing. You make the title in such a way. That it reflects the content of your page."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 413.52,
+            "end": 418.32,
+            "text": "Because if you want your website on Google. Then it will come according to the title. The index of Google."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 418.32,
+            "end": 421.35999999999996,
+            "text": "Like you guys write here. Code with Harry. Okay."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 421.35999999999996,
+            "end": 425.52,
+            "text": "And you write like this. So this thing is the title of the page. And this is the title of the page."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 425.52,
+            "end": 428.88,
+            "text": "Which is put by the YouTube people. This is the title of the page. Which is put by the Instagram people."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 428.88,
+            "end": 432.48,
+            "text": "This is the title of the page. Which is put by the GitHub people. So if the title is put on the page."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 432.48,
+            "end": 437.44,
+            "text": "And the title actually. Which reflects the content of your page. Truly."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 437.44,
+            "end": 443.76,
+            "text": "Then your website will rank very well. Now let's say I put content here. And I put an h1."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 443.76,
+            "end": 448.32,
+            "text": "And I write here Harry. And after that let's say. I write a paragraph here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 448.32,
+            "end": 453.84,
+            "text": "And I write here lorem 45. Now why did I write lorem 45? I will do view word wrap."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 453.84,
+            "end": 456.88,
+            "text": "Why did I write 45? This is a very good question. I wrote 45 because."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 456.96,
+            "end": 461.68,
+            "text": "Because I am lazy and 4 and 5 are around. So I wrote 4 and 5. I also write 23."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 461.68,
+            "end": 465.68,
+            "text": "Because they are also around. Okay, so there is no other reason. Now I will quickly preview it here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 465.68,
+            "end": 469.2,
+            "text": "I will open in browser here. So see it looks like this. Now this document is written."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 469.2,
+            "end": 474.56,
+            "text": "If I left it like this. Then this will not be a good SEO practice. I will write here about Harry."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 474.56,
+            "end": 478.48,
+            "text": "And I will write here code with Harry. Which is also my website. Okay, and what will happen by doing this?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 478.48,
+            "end": 483.68,
+            "text": "That my title will reflect here. As you can see. So what will happen by doing this kind of work?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 483.76,
+            "end": 491.76,
+            "text": "That my website will have more chances to be seen in Google. By inspecting I will also take out its lighthouse report. And I will see what are the scope of improvements."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 491.76,
+            "end": 497.6,
+            "text": "Now its lighthouse report will be very good. Because there is nothing in it that I should improve. But when I will put images etc."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 497.6,
+            "end": 500.8,
+            "text": "Then I will get suggestions. Like put width. Put height."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 500.8,
+            "end": 507.68,
+            "text": "Along with that I will tell you one more trick. So that you can see your website in any mobile. You will find out."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 507.68,
+            "end": 511.52,
+            "text": "So you guys click here. Can you see the computer here? Click on it."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 511.52,
+            "end": 517.6,
+            "text": "And after that if you choose responsive in it. So you can see that. How will your website look in any kind of device."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 517.6,
+            "end": 523.6,
+            "text": "So your website is responsive or not. You can see it here by doing this. If you want to see in a specific device."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 523.6,
+            "end": 530.8,
+            "text": "Like in iPhone 12 Pro. Your website will look like this in iPhone 12 Pro's resolution. Now don't say why there is no 15 or 16."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 530.8,
+            "end": 536.8,
+            "text": "12 Pro means a big iPhone device. Understand okay. In such a big device."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 536.8,
+            "end": 542.8,
+            "text": "How will your website look? This is just being told to you guys. So now you guys can see here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 542.8,
+            "end": 547.92,
+            "text": "How it will look in Surface Pro 7. By clicking here. How it will look in Google phones."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 547.92,
+            "end": 553.92,
+            "text": "You can also find out. And if you want to take a general view. Your website in a responsive device."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 553.92,
+            "end": 559.92,
+            "text": "In any kind of device. Like in iPad. Now if you don't have a device here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 559.92,
+            "end": 565.92,
+            "text": "Then choose responsive and find the approximate width of your device. In total, your website should look good in all the width devices. How does this happen?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 565.92,
+            "end": 571.92,
+            "text": "I will tell you later in this course. Now if you click here again. Then it will stop."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 571.92,
+            "end": 577.92,
+            "text": "As soon as it stops, your website looks like this. I will close it. Now I will tell you about Meta text."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 577.92,
+            "end": 583.92,
+            "text": "Here I will write like Meta. So look here Meta DESC is coming. I will click on Meta DESC."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 583.92,
+            "end": 589.92,
+            "text": "And here I can give the description of my page. Suppose I give. This is a page about."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 589.92,
+            "end": 595.92,
+            "text": "This is a page which contains description. Description. About Harry."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 595.92,
+            "end": 601.92,
+            "text": "Okay. And here you can write whatever page content you have. As I show you."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 601.92,
+            "end": 607.92,
+            "text": "Suppose you write what is SEO. What is SEO. And here you can see this page has this Meta description."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 607.92,
+            "end": 613.92,
+            "text": "SEO stands for this. Now it is not necessary that a search engine will parse your Meta DESC. It will not do this."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 613.92,
+            "end": 619.92,
+            "text": "If it likes it, it will parse it. And keep your Meta DESC here. If you have not put Meta DESC."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 619.92,
+            "end": 625.92,
+            "text": "Then Meta DESC can be generated from your content. So this is the responsibility of the search engine. What will Bing do? What will Google do? We don't know."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 625.92,
+            "end": 631.92,
+            "text": "But from our side our page should be absolutely to the point. Especially if we are writing a blog. And we want our page to rank organically."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 631.92,
+            "end": 637.92,
+            "text": "So here you can see that I have put Meta DESC. Now a Meta keyword used to work a lot. But now the Meta keyword."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 637.92,
+            "end": 643.92,
+            "text": "That. Has been deprecated. Meta keyword is not used at all."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 643.92,
+            "end": 649.92,
+            "text": "The code of Meta keywords looks like this. But it is believed that Meta keywords. They do not rank at all in SEO."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 649.92,
+            "end": 655.92,
+            "text": "Because people abuse it more. Suppose you have written a page about pets. And you have written what is SEO in Meta keyword."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 655.92,
+            "end": 661.92,
+            "text": "Then your page will rank. I will correct the double quotes here. So if I put Meta keyword here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 661.92,
+            "end": 667.92,
+            "text": "It is not necessary that the search engine will consider it. Some search engines do this. They do not believe in Meta keywords."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 667.92,
+            "end": 673.92,
+            "text": "They say that we do not want to see your Meta keywords. So Meta keywords used to work a lot. But now it does not work."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 673.92,
+            "end": 679.92,
+            "text": "Now the content of your page is being parsed. And now the time of AI is coming. So your content will be understood."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 679.92,
+            "end": 685.92,
+            "text": "Accordingly, it will be ranked. Now if you want to know exactly about these core web vitals. If I inspect it."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 685.92,
+            "end": 691.92,
+            "text": "And if I go to Lighthouse. And if I take out the report for the desktop. Then some core web vitals come."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 691.92,
+            "end": 697.92,
+            "text": "Like LCP, FCP. First Contextual Paint. Now you can see everything is 100."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 697.92,
+            "end": 703.92,
+            "text": "Now there was not much in this content. But you can see here. What are you doing?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 703.92,
+            "end": 709.92,
+            "text": "Pages with web socket cannot enter back forward cache. There is a web socket in this. Because we are using this extension."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 709.92,
+            "end": 715.92,
+            "text": "Live preview. This is a very good page. PWA is Progressive Web Apps."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 715.92,
+            "end": 721.92,
+            "text": "Which we will not make now. But you can see here. First Contextual Paint, Largest Contextual Paint, Total Blocking Time, Cumulative Layout Shift, Speed Index."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 721.92,
+            "end": 727.92,
+            "text": "If you want to know about all this. Like what is First Contextual Paint? What is the user going to see?"
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 727.92,
+            "end": 733.92,
+            "text": "How long has it been painted on the browser? So if you want to see this. Then you have to go to web.dev."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 733.92,
+            "end": 739.92,
+            "text": "Web.dev is a very good website. Which talks about all these things. And you can see here."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 739.92,
+            "end": 745.92,
+            "text": "You can learn about all these things. What is PWA? If you want to learn PWA."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 745.92,
+            "end": 751.92,
+            "text": "About all these things. There is a lot of good content here. But we will focus on HTML, CSS, JavaScript."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 751.92,
+            "end": 757.92,
+            "text": "And make websites in this course. This thing should have come to you. Because of which I told you about it."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 757.92,
+            "end": 763.92,
+            "text": "If you have not yet accessed the Sigma Web Development Series. Then do access it. Access the playlist."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 763.92,
+            "end": 769.92,
+            "text": "Bookmark it. Click on the star and click here to save. That's all for now."
+        },
+        {
+            "number": "6",
+            "title": "SEO and Core Web Vitals in HTML",
+            "start": 769.92,
+            "end": 773.92,
+            "text": "Thank you so much for watching this video. And I will see you next time."
+        }
+    ],
+    "text": " In today's video, we will learn about Core Web Vitals and why they are important. Like this video and keep your energy high. The thing is that your website should run on all devices in iPad, iPhone, Android, Surface Pro 4. Because we have to give a good experience to all users through our website. In this video, we will also learn that there is a hidden tool in Chrome called Lighthouse. And how you can use it to enhance your website. So write in the comment section below, Sigma Batch OP. Let's go to the computer screen. Let's roll the intro. So guys, I have come to my computer screen. And now I will make a new folder named Video 6. Video 6. And here in Video 6, I will open VS Code as always. And the thing I am going to tell you today is very important from the aspect of SEO. First of all, I want to tell you what SEO is. SEO stands for Search Engine Optimization. If you see any website, it has SEO in it. Let's take the example of Amazon.in. I opened Amazon.in. So Amazon.in wants this website to be loaded as soon as possible. So that their products can come in search. Google is a search engine. Google's responsibility is to show the best pages to the users. So Google wants to show only those pages that are fast. They present the information very well. And along with that, there are some things in them that the user has a good experience. For example, let's say there are two pages. One page has told about dog food. The other page has also told exactly the same thing about dog food. But the page 2 of these two is loaded very fast. It loads well. So Google will give it more preference. Along with that, there are core web vitals. Which Google considers to rank two pages. First of all, it is content. Content is the most important. What do you have on one page? If your content is good, then maybe your website can rank without core web vitals. But if you are competing with a page that has presented almost similar quality content. Then your core web vitals will be seen. And if your core web vitals are good, then you will be given preference. So the first thing that comes in the core web vitals is your CLS. You see this video here. Which I have run from web.dev website. You will see that someone comes to your website. And he is trying to cancel the order here. And by mistake, the time he canceled, this thing above became visible. And he shifted the layout. And the order is complete. But the user wanted the order to be incomplete. He wanted to click on no. In this case, the user experience is very bad. And as you saw in this video, it should not be like this. That's why our CLS should be as low as possible. Now what is the definition of CLS? Cumulative layout shift means. How much is shifting while the page is loading. Assume that you have loaded the page. And first of all, you get to see this. It was above first. And after that, when this keyterm part was loaded. So everything shifted down. Layout should not shift. If you put width and height in images. Then the layout will not shift. The next metric we are going to talk about is LCP. And LCP stands for Largest Contextual Paint. This means that if the user is viewing a page. Then the biggest element on it. For example, the biggest part in this is this image. How long is it loading? Means the whole page will be loaded. But the biggest looking element. Which is the most important. How long is it loading? Assume that web.dev and Google. A good LCP score should be 2.5 seconds. Means the biggest element should be loaded in 2.5 seconds. After this comes the third metric which is FID. Which stands for First Input Delay. First Input Delay means that. If any user has clicked on any input element. Like on a button or any type of input. On a page. So how long does that input process? For example, if you click on a button. So how long does that button click browser process? And if we assume Google and web.dev. So in less than 100 milliseconds. Your input should start processing. So these were the three core web vitals. Which are very important. For your information. These core web vitals are updated. But these three are very important. And you should know. Now I will show you. What is the lighthouse report? And why do they generate? And how will these three core web vitals get value from there? So I will tell you here. If you will inspect by right clicking. And you may be coming to the right side. So you can click here and bring it down. By clicking here. If you want, you can bring it here again. And by clicking here, you can bring it down. I prefer it down. Because I am used to seeing it down from the starting. Now you can see the option of lighthouse here. Lighthouse basically generates a report for you. And tells you. What can be improved in your HTML page? For example, if I want to see here on mobile. How mobile users see my website. So I will click on mobile. Or I will click on desktop. I will close this tab. I will click on mobile. And I will click on analyze page load. So this will generate a report. Lighthouse for me. You can see here. That a report has been generated. In this, performance, accessibility. Best practices, SE and PWA. All these things are being shown. Now here you can see. Some things are shown in red. That is, the scope of improvement is in the page. Now here you are telling. That size your images properly. Your website can be loaded 2.7 seconds fast. So all these suggestions. They are given to you. Through lighthouse. And if you incorporate these suggestions. Then your website will be loaded quite well. And will give a good experience to the user. Now you can see here. Image elements do not have explicit width and height. So you should give width and height. The image width and height attribute. Which we read in the last video. That should be used. So that in your browser. There is a reserve space. When we set width and height in HTML. Then there is a reserve space in the browser. Otherwise if we do not set height and width. Then what will happen. That our browser. It will not know how much space to reserve. And as long as the CSS will load. All the page will shift from bottom to top. So we don't want our page. Shift in loading time. If our page starts shifting. So if we are going to click here. So by mistake when it shifts. Then we can click here. Suppose an image was going to come here. I am going to click here. And as long as I clicked. During that time this image was loaded. And all this content shifted down. And instead of clicking here by mistake. I will click on the image. This is called cumulative layout shift. So this kind of shift. Is not preferred at all. Google does not prefer at all. And this should be the least. You can see that the space is very less. Cumulative layout shift. So we have to keep the cumulative layout shift. So that our user. Can get a very good experience. So here are many more suggestions. And this is for our mobile. Now we can generate a desktop report. And the desktop report will be generated. So as you can see. That it has generated a report. 92 marks in performance. 100 out of 82 in accessibility. 75 in best practices. 75 in SEO. Now you see here. That the good things. That have been told here. And the scope of improvement. Lighthouse tells you. So this is a hidden tool. Which we should all use. Now I want to tell you. About meta tags and meta description. So what I will do here. That I will make a new file. I will name it index.html. And after making one html file. The first SEO element. I want to tell you. That is title. If your title is reflecting. The content of your page. Then this is a very good SEO practice. Whenever your page is changing. You make the title in such a way. That it reflects the content of your page. Because if you want your website on Google. Then it will come according to the title. The index of Google. Like you guys write here. Code with Harry. Okay. And you write like this. So this thing is the title of the page. And this is the title of the page. Which is put by the YouTube people. This is the title of the page. Which is put by the Instagram people. This is the title of the page. Which is put by the GitHub people. So if the title is put on the page. And the title actually. Which reflects the content of your page. Truly. Then your website will rank very well. Now let's say I put content here. And I put an h1. And I write here Harry. And after that let's say. I write a paragraph here. And I write here lorem 45. Now why did I write lorem 45? I will do view word wrap. Why did I write 45? This is a very good question. I wrote 45 because. Because I am lazy and 4 and 5 are around. So I wrote 4 and 5. I also write 23. Because they are also around. Okay, so there is no other reason. Now I will quickly preview it here. I will open in browser here. So see it looks like this. Now this document is written. If I left it like this. Then this will not be a good SEO practice. I will write here about Harry. And I will write here code with Harry. Which is also my website. Okay, and what will happen by doing this? That my title will reflect here. As you can see. So what will happen by doing this kind of work? That my website will have more chances to be seen in Google. By inspecting I will also take out its lighthouse report. And I will see what are the scope of improvements. Now its lighthouse report will be very good. Because there is nothing in it that I should improve. But when I will put images etc. Then I will get suggestions. Like put width. Put height. Along with that I will tell you one more trick. So that you can see your website in any mobile. You will find out. So you guys click here. Can you see the computer here? Click on it. And after that if you choose responsive in it. So you can see that. How will your website look in any kind of device. So your website is responsive or not. You can see it here by doing this. If you want to see in a specific device. Like in iPhone 12 Pro. Your website will look like this in iPhone 12 Pro's resolution. Now don't say why there is no 15 or 16. 12 Pro means a big iPhone device. Understand okay. In such a big device. How will your website look? This is just being told to you guys. So now you guys can see here. How it will look in Surface Pro 7. By clicking here. How it will look in Google phones. You can also find out. And if you want to take a general view. Your website in a responsive device. In any kind of device. Like in iPad. Now if you don't have a device here. Then choose responsive and find the approximate width of your device. In total, your website should look good in all the width devices. How does this happen? I will tell you later in this course. Now if you click here again. Then it will stop. As soon as it stops, your website looks like this. I will close it. Now I will tell you about Meta text. Here I will write like Meta. So look here Meta DESC is coming. I will click on Meta DESC. And here I can give the description of my page. Suppose I give. This is a page about. This is a page which contains description. Description. About Harry. Okay. And here you can write whatever page content you have. As I show you. Suppose you write what is SEO. What is SEO. And here you can see this page has this Meta description. SEO stands for this. Now it is not necessary that a search engine will parse your Meta DESC. It will not do this. If it likes it, it will parse it. And keep your Meta DESC here. If you have not put Meta DESC. Then Meta DESC can be generated from your content. So this is the responsibility of the search engine. What will Bing do? What will Google do? We don't know. But from our side our page should be absolutely to the point. Especially if we are writing a blog. And we want our page to rank organically. So here you can see that I have put Meta DESC. Now a Meta keyword used to work a lot. But now the Meta keyword. That. Has been deprecated. Meta keyword is not used at all. The code of Meta keywords looks like this. But it is believed that Meta keywords. They do not rank at all in SEO. Because people abuse it more. Suppose you have written a page about pets. And you have written what is SEO in Meta keyword. Then your page will rank. I will correct the double quotes here. So if I put Meta keyword here. It is not necessary that the search engine will consider it. Some search engines do this. They do not believe in Meta keywords. They say that we do not want to see your Meta keywords. So Meta keywords used to work a lot. But now it does not work. Now the content of your page is being parsed. And now the time of AI is coming. So your content will be understood. Accordingly, it will be ranked. Now if you want to know exactly about these core web vitals. If I inspect it. And if I go to Lighthouse. And if I take out the report for the desktop. Then some core web vitals come. Like LCP, FCP. First Contextual Paint. Now you can see everything is 100. Now there was not much in this content. But you can see here. What are you doing? Pages with web socket cannot enter back forward cache. There is a web socket in this. Because we are using this extension. Live preview. This is a very good page. PWA is Progressive Web Apps. Which we will not make now. But you can see here. First Contextual Paint, Largest Contextual Paint, Total Blocking Time, Cumulative Layout Shift, Speed Index. If you want to know about all this. Like what is First Contextual Paint? What is the user going to see? How long has it been painted on the browser? So if you want to see this. Then you have to go to web.dev. Web.dev is a very good website. Which talks about all these things. And you can see here. You can learn about all these things. What is PWA? If you want to learn PWA. About all these things. There is a lot of good content here. But we will focus on HTML, CSS, JavaScript. And make websites in this course. This thing should have come to you. Because of which I told you about it. If you have not yet accessed the Sigma Web Development Series. Then do access it. Access the playlist. Bookmark it. Click on the star and click here to save. That's all for now. Thank you so much for watching this video. And I will see you next time."
+}

@@ -1,0 +1,86 @@
+import pandas as pd
+from sklearn.metrics.pairwise import cosine_similarity
+import numpy as np
+import joblib
+import requests
+import os
+
+
+OLLAMA_URL = "http://localhost:11434/api/embed"
+MODEL_NAME = "bge-m3"
+
+
+def create_embedding(text_list):
+    try:
+        r = requests.post(
+            OLLAMA_URL,
+            json={
+                "model": MODEL_NAME,
+                "input": text_list
+            },
+            timeout=120
+        )
+
+        r.raise_for_status()
+        return r.json()["embeddings"]
+
+    except Exception as e:
+        print("❌ Ollama is not responding properly.")
+        print("ERROR:", e)
+        exit(1)
+
+
+# ✅ Ensure embeddings file exists
+if not os.path.exists("embeddings.joblib"):
+    print("❌ embeddings.joblib not found. Please generate embeddings first.")
+    exit(1)
+
+df = joblib.load("embeddings.joblib")
+
+
+incoming_query = input("Ask Your Query: ")
+
+question_embedding = create_embedding([incoming_query])[0]
+
+
+# ✅ Similarity Search
+similarities = cosine_similarity(
+    np.vstack(df["embedding"]),
+    [question_embedding]
+).flatten()
+
+top_results = 5
+max_indx = similarities.argsort()[::-1][:top_results]
+
+# ✅ USE iloc (correct & safe)
+new_df = df.iloc[max_indx]
+
+
+# ✅ Cleaner JSON for LLM
+context_json = new_df[["title", "number", "start", "end", "text"]] \
+    .to_json(orient="records", indent=2)
+
+
+prompt = f"""
+You are an AI teaching assistant for the Sigma Web Development Course.
+
+Below are relevant subtitle chunks from the course videos containing:
+Video Title, Video Number, Start Time, End Time, and Text:
+
+{context_json}
+---------------------------------
+User Question:
+"{incoming_query}"
+
+TASK:
+- Tell the user in which video their question is explained.
+- Mention the exact approximate timestamp.
+- Guide the user to that specific part.
+- If the question is unrelated, politely say that you only answer questions related to this course.
+"""
+
+
+with open("prompt.txt", "w", encoding="utf-8") as f:
+    f.write(prompt)
+
+print("✅ Prompt successfully written to prompt.txt")

@@ -1,0 +1,3 @@
+The box model is taught in Video Number 18.
+
+To understand where the box model starts being discussed in more detail, I recommend checking from timestamp 01:49 MM:SS in Video Number 18. This should provide a comprehensive introduction to the concept of the box model in CSS.

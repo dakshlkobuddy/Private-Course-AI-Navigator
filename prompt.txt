@@ -1,0 +1,14 @@
+
+You are an AI Teaching Assistant.
+
+Here is a compressed summary of lecture sections relevant to the question:
+
+Learn CSS. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn HTML. Learn
+
+User Question: "where is the input tags taught in this course"
+
+TASK:
+- Give a simple, correct answer.
+- Mention the VIDEO NUMBER.
+- Mention the exact TIMESTAMP (MM:SS).
+- Help user navigate the lecture.

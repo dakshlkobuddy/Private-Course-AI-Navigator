@@ -1,0 +1,59 @@
+import pandas as pd
+from sklearn.metrics.pairwise import cosine_similarity
+import numpy as np
+import joblib
+import requests
+import os
+
+
+def create_embedding(text_list):
+    try:
+        r = requests.post(
+            "http://localhost:11434/api/embed",
+            json={"model": "bge-m3", "input": text_list},
+            timeout=120
+        )
+        r.raise_for_status()
+        return r.json()["embeddings"]
+    except Exception as e:
+        print("❌ Ollama error:", e)
+        exit()
+
+
+# ✅ File safety
+if not os.path.exists("embeddings.joblib"):
+    print("❌ embeddings.joblib not found. Generate embeddings first.")
+    exit()
+
+df = joblib.load("embeddings.joblib")
+
+embedding_matrix = np.vstack(df["embedding"])
+
+incoming_query = input("Ask Your Query: ")
+
+question_embedding = create_embedding([incoming_query])[0]
+
+similarities = cosine_similarity(
+    embedding_matrix,
+    [question_embedding]
+).flatten()
+
+top_results = 3
+threshold = 0.35
+
+max_indx = similarities.argsort()[::-1][:top_results]
+valid_indx = [i for i in max_indx if similarities[i] > threshold]
+
+if not valid_indx:
+    print("❌ This topic is not clearly covered in the course.")
+    exit()
+
+new_df = df.iloc[valid_indx]
+
+for index, item in new_df.iterrows():
+    print("\n--------------------------------")
+    print("📌 Video Title:", item["title"])
+    print("🎥 Video Number:", item["number"])
+    print("⏰ Timestamp:", item["start"], "to", item["end"])
+    print("📝 Content:", item["text"])
+    print("✅ Confidence Score:", round(similarities[index], 3))
